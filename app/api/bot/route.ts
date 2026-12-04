@@ -4,7 +4,8 @@ import {
   LOVEVERSE_PROMPT,
   PORTFOLIO_PROMPT,
   MUNDOCRIPTO_PROMPT,
-  PRODFIND_PROMPT
+  PRODFIND_PROMPT,
+  MINHACARTINHA_PROMPT
 } from '../../prompt/project/projectPrompts';
 
 type OpenRouterMessage = {
@@ -53,9 +54,15 @@ export async function POST(req: Request) {
 
     const { history = [], projectTitle } = await req.json()
 
+    console.log('projectTitle', projectTitle)
+
     switch (projectTitle) {
       case 'loveVerse':
         prompt = LOVEVERSE_PROMPT;
+        break;
+
+      case 'minhaCartinha':
+        prompt = MINHACARTINHA_PROMPT;
         break;
 
       case 'portfolio':

@@ -7,6 +7,13 @@ export const projectsArray = [
         date: "2026",
     },
     {
+        title: "Minha Cartinha",
+        description: "Uma plataforma que permite usuários criarem cartinhas de amor personalizadas e interativas, com melhorias de design e animações.",
+        src: "/images/minhacartinha.png",
+        stackSrc: ["/images/nextjs.png", "/images/typescript.png", "/images/tailwind.png"],
+        date: "2026",
+    },
+    {
         title: "ProdFind",
         description: "Uma plataforma de compra e venda de produtos baseados em localização próxima, com mapa interativo.",
         src: "/images/prodfind.png",

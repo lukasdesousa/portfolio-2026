@@ -19,6 +19,16 @@ export const projectsInfo = [
         github: "https://github.com/lukasdesousa/LoveVerse"
     },
     {
+        title: "minhaCartinha",
+        description: "Uma plataforma que espalha amor.",
+        main_image: "/images/minhacartinha.png",
+        srcs: ["/images/minhacartinha-screenshot.png", "/images/minhacartinha-screenshot2.png", "/images/minhacartinha-screenshot3.png"],
+        date: "2026",
+        cards: ["A Minha Cartinha surgiu com a ideia de que pessoas pudessem criar e compartilhar cartinhas de amor para seus companheiros gratuitamente, ou em plano com recursos premium.", "Foi implementado melhorias de design e funcionalidades, incluindo a capacidade de criar cartinhas personalizadas com roletas, vales do amor e compartilhar com o(a) parceiro(a).", "Este projeto me proporcionou um aprendizado significativo, especialmente no desenvolvimento de funcionalidades interativas e na criação de experiências envolventes para os usuários. A implementação da carta interativa. Também utilizei tecnologias como Prisma, CLOUDINARY para guardar imagens, Neon Tech (PostGRE) como banco de dados SQL e Resend para envio de e-mails."],
+        link: "https://minhacartinha.com.br",
+        github: "https://github.com/lukasdesousa/MinhaCartinha"
+    },
+    {
         title: "mundocripto",
         description: "Uma ferramenta de análise de criptomoedas na rede Solana.",
         main_image: "/images/mundocripto.png",
