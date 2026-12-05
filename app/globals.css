@@ -41,6 +41,26 @@ body {
   }
 }
 
+.work-carousel .slick-dots li button {
+    background: #a78bfa !important;
+    opacity: 0.35;
+}
+
+.work-carousel .slick-dots li.slick-active button {
+    background: #8b5cf6 !important;
+    opacity: 1;
+}
+
+.work-carousel .slick-prev,
+.work-carousel .slick-next {
+    z-index: 10;
+}
+
+.work-carousel .slick-prev::after,
+.work-carousel .slick-next::after {
+    border-color: #8b5cf6 !important;
+}
+
 .animate-holographic {
   animation: holographic 3s linear infinite;
 }
