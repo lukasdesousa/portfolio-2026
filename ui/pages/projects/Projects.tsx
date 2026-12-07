@@ -74,16 +74,14 @@ export default function Projects() {
     return (
         <>
             <Header />
-            <div className="min-h-screen flex items-center justify-center">
+            <div className="min-h-screen flex items-center justify-center mt-15">
                 <main className="w-full">
-
-
                     {/* HERO SECTION */}
-                    <section className="relative overflow-hidden px-6 lg:px-30 pt-20 pb-12 lg:pt-24 lg:pb-16">
+                    <section className="relative overflow-hidden px-6 lg:px-30 pt-20 pb-12 lg:pt-24  lg:pb-16">
 
                         {/* GLOW */}
-                        <div className="absolute top-10 left-10 w-64 h-64 bg-purple-500/15 rounded-full blur-[100px] pointer-events-none" />
-                        <div className="absolute bottom-0 right-10 w-64 h-64 bg-blue-500/15 rounded-full blur-[100px] pointer-events-none" />
+                        <div className="absolute top-10 left-10 w-64 h-64 bg-purple-500/15 rounded-full blur-[100px] pointer-events-none " />
+                        <div className="absolute bottom-0 right-10 w-64 h-64 bg-blue-500/15 rounded-full blur-[100px] pointer-events-none " />
 
                         <div className="relative z-10 grid lg:grid-cols-2 items-center gap-8 lg:gap-12">
 
